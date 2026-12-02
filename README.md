@@ -12,8 +12,6 @@ What I know-
 >HTML and CSS
 >C / C++
 I'm working on developing my skills through hands-on projects, and I'm constantly trying to learn new technologies.
-
-
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/abtahiiftakherrionn) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/abtahiiftakher) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abtahi-iftakher-rion-087a24453) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Abtahi56023) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abtahiiftakherrion@gmail.com) 
 
