@@ -6,7 +6,7 @@
 - 💬 Ask me about C/C++
 - 📫 How to reach me: abtahiiftakherrion@gmail.com
 - 😄 Pronouns: HE
-- 👊About Me
+- 👊About Me-
 I'm a Computer Science and Engineering (CSE) student at Bangladesh University of Business and Technology (BUBT). My permanent home is in Jessore, Bangladesh, and I currently live in Mirpur, Dhaka.
 What I know-
 HTML and CSS
